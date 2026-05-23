@@ -1,0 +1,923 @@
+2026-05-23T16:48:55.682+05:30  INFO 20068 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : Starting JwtdemoApplication using Java 17.0.12 with PID 20068 (C:\Users\Lakshman Singh\Desktop\assignment\target\classes started by Lakshman Singh in C:\Users\Lakshman Singh\Desktop\assignment)
+2026-05-23T16:48:55.684+05:30  INFO 20068 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-05-23T16:48:56.311+05:30  INFO 20068 --- [security] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-23T16:48:56.379+05:30  INFO 20068 --- [security] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57 ms. Found 2 JPA repository interfaces.
+2026-05-23T16:48:56.891+05:30  INFO 20068 --- [security] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8443 (https)
+2026-05-23T16:48:56.909+05:30  INFO 20068 --- [security] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-23T16:48:56.909+05:30  INFO 20068 --- [security] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2026-05-23T16:48:56.983+05:30  INFO 20068 --- [security] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-23T16:48:56.984+05:30  INFO 20068 --- [security] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1251 ms
+2026-05-23T16:48:57.146+05:30  INFO 20068 --- [security] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-23T16:48:57.222+05:30  INFO 20068 --- [security] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2026-05-23T16:48:57.258+05:30  INFO 20068 --- [security] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-23T16:48:57.479+05:30  INFO 20068 --- [security] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-23T16:48:57.516+05:30  INFO 20068 --- [security] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-23T16:48:57.709+05:30  INFO 20068 --- [security] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6c830ebd
+2026-05-23T16:48:57.709+05:30  INFO 20068 --- [security] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-23T16:48:57.767+05:30  WARN 20068 --- [security] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-23T16:48:57.779+05:30  INFO 20068 --- [security] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-23T16:48:58.502+05:30  INFO 20068 --- [security] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-23T16:48:58.797+05:30  WARN 20068 --- [security] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-05-23T16:48:58.799+05:30  WARN 20068 --- [security] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "ukr43af9ap4edm43mmtq01oddj6" of relation "users" does not exist, skipping
+2026-05-23T16:48:58.802+05:30  INFO 20068 --- [security] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-23T16:48:59.399+05:30  INFO 20068 --- [security] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-23T16:48:59.401+05:30  WARN 20068 --- [security] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-23T16:48:59.497+05:30  WARN 20068 --- [security] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-23T16:48:59.943+05:30 DEBUG 20068 --- [security] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, LoggingFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-05-23T16:49:00.379+05:30  INFO 20068 --- [security] [main] o.a.t.util.net.NioEndpoint.certificate   : Connector [https-jsse-nio-8443], TLS virtual host [_default_], certificate type [UNDEFINED] configured from keystore [C:\Users\Lakshman Singh\.keystore] using alias [mykey] with trust store [null]
+2026-05-23T16:49:00.409+05:30  INFO 20068 --- [security] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8443 (https) with context path '/'
+2026-05-23T16:49:00.421+05:30  INFO 20068 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : Started JwtdemoApplication in 5.188 seconds (process running for 5.474)
+2026-05-23T16:49:00.982+05:30  INFO 20068 --- [security] [main] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: DATABASE_SEEDING for user: system
+2026-05-23T16:49:00.983+05:30  INFO 20068 --- [security] [main] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:49:00.9750114] [AUDIT] [DATABASE_SEEDING] User: system - IP: 127.0.0.1 - Message: Successfully seeded test users into the database
+2026-05-23T16:51:02.835+05:30  INFO 20068 --- [security] [https-jsse-nio-8443-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-23T16:51:02.836+05:30  INFO 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-23T16:51:02.838+05:30  INFO 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-23T16:51:02.891+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:51:02.927+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:51:02.934+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:51:03.594+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2026-05-23T16:51:03.648+05:30  INFO 20068 --- [security] [https-jsse-nio-8443-exec-2] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:51:03.6483287] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 727 ms
+2026-05-23T16:51:03.650+05:30 ERROR 20068 --- [security] [https-jsse-nio-8443-exec-2] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: io.jsonwebtoken.io.DecodingException: Illegal base64 character: '-'] with root cause
+
+io.jsonwebtoken.io.DecodingException: Illegal base64 character: '-'
+	at io.jsonwebtoken.io.Base64.ctoi(Base64.java:221) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64.decodeFast(Base64.java:270) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64Decoder.decode(Base64Decoder.java:36) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64Decoder.decode(Base64Decoder.java:23) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.ExceptionPropagatingDecoder.decode(ExceptionPropagatingDecoder.java:36) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at com.example.jwtdemo.config.JWTUtils.getSignKey(JWTUtils.java:70) ~[classes/:na]
+	at com.example.jwtdemo.config.JWTUtils.generateToken(JWTUtils.java:30) ~[classes/:na]
+	at com.example.jwtdemo.controller.AuthController.login(AuthController.java:107) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.33.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.33.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at com.example.jwtdemo.config.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at com.example.jwtdemo.config.LoggingFilter.doFilterInternal(LoggingFilter.java:36) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:238) ~[spring-security-config-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at java.base/java.lang.Thread.run(Thread.java:842) ~[na:na]
+
+2026-05-23T16:51:03.688+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-05-23T16:51:03.691+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:51:03.696+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T16:51:21.026+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:51:21.028+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:51:21.029+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:51:21.192+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-9] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2026-05-23T16:51:21.195+05:30  INFO 20068 --- [security] [https-jsse-nio-8443-exec-9] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:51:21.1941085] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 166 ms
+2026-05-23T16:51:21.196+05:30 ERROR 20068 --- [security] [https-jsse-nio-8443-exec-9] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: io.jsonwebtoken.io.DecodingException: Illegal base64 character: '-'] with root cause
+
+io.jsonwebtoken.io.DecodingException: Illegal base64 character: '-'
+	at io.jsonwebtoken.io.Base64.ctoi(Base64.java:221) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64.decodeFast(Base64.java:270) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64Decoder.decode(Base64Decoder.java:36) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64Decoder.decode(Base64Decoder.java:23) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.ExceptionPropagatingDecoder.decode(ExceptionPropagatingDecoder.java:36) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at com.example.jwtdemo.config.JWTUtils.getSignKey(JWTUtils.java:70) ~[classes/:na]
+	at com.example.jwtdemo.config.JWTUtils.generateToken(JWTUtils.java:30) ~[classes/:na]
+	at com.example.jwtdemo.controller.AuthController.login(AuthController.java:107) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.33.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.33.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at com.example.jwtdemo.config.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at com.example.jwtdemo.config.LoggingFilter.doFilterInternal(LoggingFilter.java:36) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:238) ~[spring-security-config-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at java.base/java.lang.Thread.run(Thread.java:842) ~[na:na]
+
+2026-05-23T16:51:21.202+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-05-23T16:51:21.203+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:51:21.203+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-9] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T16:55:52.888+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:55:52.897+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:55:52.899+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:55:53.180+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2026-05-23T16:55:53.199+05:30  INFO 20068 --- [security] [https-jsse-nio-8443-exec-2] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:55:53.1963809] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 300 ms
+2026-05-23T16:55:53.205+05:30 ERROR 20068 --- [security] [https-jsse-nio-8443-exec-2] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: io.jsonwebtoken.io.DecodingException: Illegal base64 character: '-'] with root cause
+
+io.jsonwebtoken.io.DecodingException: Illegal base64 character: '-'
+	at io.jsonwebtoken.io.Base64.ctoi(Base64.java:221) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64.decodeFast(Base64.java:270) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64Decoder.decode(Base64Decoder.java:36) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64Decoder.decode(Base64Decoder.java:23) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.ExceptionPropagatingDecoder.decode(ExceptionPropagatingDecoder.java:36) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at com.example.jwtdemo.config.JWTUtils.getSignKey(JWTUtils.java:70) ~[classes/:na]
+	at com.example.jwtdemo.config.JWTUtils.generateToken(JWTUtils.java:30) ~[classes/:na]
+	at com.example.jwtdemo.controller.AuthController.login(AuthController.java:107) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.33.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.33.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at com.example.jwtdemo.config.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at com.example.jwtdemo.config.LoggingFilter.doFilterInternal(LoggingFilter.java:36) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:238) ~[spring-security-config-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at java.base/java.lang.Thread.run(Thread.java:842) ~[na:na]
+
+2026-05-23T16:55:53.233+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-05-23T16:55:53.233+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:55:53.234+05:30 DEBUG 20068 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T16:56:03.245+05:30  INFO 20068 --- [security] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-23T16:56:03.407+05:30  INFO 20068 --- [security] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-23T16:56:03.509+05:30  INFO 20068 --- [security] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-23T16:56:03.628+05:30  INFO 20068 --- [security] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-23T16:56:03.702+05:30  INFO 20068 --- [security] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-23T16:56:18.858+05:30  INFO 16532 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : Starting JwtdemoApplication using Java 17.0.12 with PID 16532 (C:\Users\Lakshman Singh\Desktop\assignment\target\classes started by Lakshman Singh in C:\Users\Lakshman Singh\Desktop\assignment)
+2026-05-23T16:56:18.860+05:30  INFO 16532 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-05-23T16:56:20.012+05:30  INFO 16532 --- [security] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-23T16:56:20.152+05:30  INFO 16532 --- [security] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 118 ms. Found 2 JPA repository interfaces.
+2026-05-23T16:56:21.033+05:30  INFO 16532 --- [security] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8443 (https)
+2026-05-23T16:56:21.056+05:30  INFO 16532 --- [security] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-23T16:56:21.056+05:30  INFO 16532 --- [security] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2026-05-23T16:56:21.158+05:30  INFO 16532 --- [security] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-23T16:56:21.158+05:30  INFO 16532 --- [security] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2199 ms
+2026-05-23T16:56:21.372+05:30  INFO 16532 --- [security] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-23T16:56:21.458+05:30  INFO 16532 --- [security] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2026-05-23T16:56:21.501+05:30  INFO 16532 --- [security] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-23T16:56:21.814+05:30  INFO 16532 --- [security] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-23T16:56:21.858+05:30  INFO 16532 --- [security] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-23T16:56:22.085+05:30  INFO 16532 --- [security] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@43d3995f
+2026-05-23T16:56:22.086+05:30  INFO 16532 --- [security] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-23T16:56:22.148+05:30  WARN 16532 --- [security] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-23T16:56:22.174+05:30  INFO 16532 --- [security] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-23T16:56:23.086+05:30  INFO 16532 --- [security] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-23T16:56:23.191+05:30  INFO 16532 --- [security] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-23T16:56:23.588+05:30  INFO 16532 --- [security] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-23T16:56:23.589+05:30  WARN 16532 --- [security] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-23T16:56:23.657+05:30  WARN 16532 --- [security] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-23T16:56:23.953+05:30 DEBUG 16532 --- [security] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, LoggingFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-05-23T16:56:24.311+05:30  INFO 16532 --- [security] [main] o.a.t.util.net.NioEndpoint.certificate   : Connector [https-jsse-nio-8443], TLS virtual host [_default_], certificate type [UNDEFINED] configured from keystore [C:\Users\Lakshman Singh\.keystore] using alias [mykey] with trust store [null]
+2026-05-23T16:56:24.346+05:30  INFO 16532 --- [security] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8443 (https) with context path '/'
+2026-05-23T16:56:24.357+05:30  INFO 16532 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : Started JwtdemoApplication in 6.182 seconds (process running for 6.617)
+2026-05-23T16:56:33.614+05:30  INFO 16532 --- [security] [https-jsse-nio-8443-exec-6] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-23T16:56:33.615+05:30  INFO 16532 --- [security] [https-jsse-nio-8443-exec-6] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-23T16:56:33.618+05:30  INFO 16532 --- [security] [https-jsse-nio-8443-exec-6] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-23T16:56:33.692+05:30 DEBUG 16532 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:56:33.728+05:30 DEBUG 16532 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:56:33.736+05:30 DEBUG 16532 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:56:34.483+05:30 DEBUG 16532 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2026-05-23T16:56:34.558+05:30  INFO 16532 --- [security] [https-jsse-nio-8443-exec-6] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:56:34.5568496] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 834 ms
+2026-05-23T16:56:34.559+05:30 ERROR 16532 --- [security] [https-jsse-nio-8443-exec-6] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: io.jsonwebtoken.security.WeakKeyException: The specified key byte array is 128 bits which is not secure enough for any JWT HMAC-SHA algorithm.  The JWT JWA Specification (RFC 7518, Section 3.2) states that keys used with HMAC-SHA algorithms MUST have a size >= 256 bits (the key size must be greater than or equal to the hash output size).  Consider using the io.jsonwebtoken.security.Keys#secretKeyFor(SignatureAlgorithm) method to create a key guaranteed to be secure enough for your preferred HMAC-SHA algorithm.  See https://tools.ietf.org/html/rfc7518#section-3.2 for more information.] with root cause
+
+io.jsonwebtoken.security.WeakKeyException: The specified key byte array is 128 bits which is not secure enough for any JWT HMAC-SHA algorithm.  The JWT JWA Specification (RFC 7518, Section 3.2) states that keys used with HMAC-SHA algorithms MUST have a size >= 256 bits (the key size must be greater than or equal to the hash output size).  Consider using the io.jsonwebtoken.security.Keys#secretKeyFor(SignatureAlgorithm) method to create a key guaranteed to be secure enough for your preferred HMAC-SHA algorithm.  See https://tools.ietf.org/html/rfc7518#section-3.2 for more information.
+	at io.jsonwebtoken.security.Keys.hmacShaKeyFor(Keys.java:96) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at com.example.jwtdemo.config.JWTUtils.getSignKey(JWTUtils.java:71) ~[classes/:na]
+	at com.example.jwtdemo.config.JWTUtils.generateToken(JWTUtils.java:30) ~[classes/:na]
+	at com.example.jwtdemo.controller.AuthController.login(AuthController.java:107) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.33.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.33.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at com.example.jwtdemo.config.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at com.example.jwtdemo.config.LoggingFilter.doFilterInternal(LoggingFilter.java:36) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243) ~[spring-webmvc-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:238) ~[spring-security-config-6.4.1.jar:6.4.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.0.jar:6.2.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.33.jar:10.1.33]
+	at java.base/java.lang.Thread.run(Thread.java:842) ~[na:na]
+
+2026-05-23T16:56:34.599+05:30 DEBUG 16532 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-05-23T16:56:34.600+05:30 DEBUG 16532 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:56:34.603+05:30 DEBUG 16532 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T16:58:42.349+05:30  INFO 16532 --- [security] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-23T16:58:42.401+05:30  INFO 16532 --- [security] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-23T16:58:42.409+05:30  INFO 16532 --- [security] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-23T16:58:42.424+05:30  INFO 16532 --- [security] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-23T16:58:42.436+05:30  INFO 16532 --- [security] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-23T16:58:49.388+05:30  INFO 12060 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : Starting JwtdemoApplication using Java 17.0.12 with PID 12060 (C:\Users\Lakshman Singh\Desktop\assignment\target\classes started by Lakshman Singh in C:\Users\Lakshman Singh\Desktop\assignment)
+2026-05-23T16:58:49.390+05:30  INFO 12060 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-05-23T16:58:50.198+05:30  INFO 12060 --- [security] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-23T16:58:50.280+05:30  INFO 12060 --- [security] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 68 ms. Found 2 JPA repository interfaces.
+2026-05-23T16:58:50.804+05:30  INFO 12060 --- [security] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8443 (https)
+2026-05-23T16:58:50.845+05:30  INFO 12060 --- [security] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-23T16:58:50.846+05:30  INFO 12060 --- [security] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2026-05-23T16:58:50.912+05:30  INFO 12060 --- [security] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-23T16:58:50.912+05:30  INFO 12060 --- [security] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1476 ms
+2026-05-23T16:58:51.103+05:30  INFO 12060 --- [security] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-23T16:58:51.164+05:30  INFO 12060 --- [security] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2026-05-23T16:58:51.195+05:30  INFO 12060 --- [security] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-23T16:58:51.440+05:30  INFO 12060 --- [security] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-23T16:58:51.467+05:30  INFO 12060 --- [security] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-23T16:58:51.665+05:30  INFO 12060 --- [security] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7d537616
+2026-05-23T16:58:51.667+05:30  INFO 12060 --- [security] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-23T16:58:51.719+05:30  WARN 12060 --- [security] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-23T16:58:51.737+05:30  INFO 12060 --- [security] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-23T16:58:52.598+05:30  INFO 12060 --- [security] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-23T16:58:52.664+05:30  INFO 12060 --- [security] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-23T16:58:53.040+05:30  INFO 12060 --- [security] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-23T16:58:53.040+05:30  WARN 12060 --- [security] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-23T16:58:53.085+05:30  WARN 12060 --- [security] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-23T16:58:53.383+05:30 DEBUG 12060 --- [security] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, LoggingFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-05-23T16:58:53.868+05:30  INFO 12060 --- [security] [main] o.a.t.util.net.NioEndpoint.certificate   : Connector [https-jsse-nio-8443], TLS virtual host [_default_], certificate type [UNDEFINED] configured from keystore [C:\Users\Lakshman Singh\.keystore] using alias [mykey] with trust store [null]
+2026-05-23T16:58:53.899+05:30  INFO 12060 --- [security] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8443 (https) with context path '/'
+2026-05-23T16:58:53.918+05:30  INFO 12060 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : Started JwtdemoApplication in 5.033 seconds (process running for 5.342)
+2026-05-23T16:58:59.634+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-23T16:58:59.635+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-23T16:58:59.638+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-23T16:58:59.710+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:58:59.735+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:58:59.742+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:59:00.364+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2026-05-23T16:59:00.633+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_SUCCESS for user: user
+2026-05-23T16:59:00.634+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:00.5316131] [AUDIT] [LOGIN_SUCCESS] User: user - IP: 0:0:0:0:0:0:0:1 - Message: User successfully logged in
+2026-05-23T16:59:00.639+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: TOKEN_GENERATED for user: user
+2026-05-23T16:59:00.640+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:00.6354942] [AUDIT] [TOKEN_GENERATED] User: user - IP: 0:0:0:0:0:0:0:1 - Message: JWT generated successfully for user
+2026-05-23T16:59:00.711+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:59:00.7104715] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 983 ms
+2026-05-23T16:59:08.982+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:59:08.984+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:08.985+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:59:09.199+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2026-05-23T16:59:09.214+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_SUCCESS for user: user
+2026-05-23T16:59:09.216+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:09.2041539] [AUDIT] [LOGIN_SUCCESS] User: user - IP: 0:0:0:0:0:0:0:1 - Message: User successfully logged in
+2026-05-23T16:59:09.230+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: TOKEN_GENERATED for user: user
+2026-05-23T16:59:09.232+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:09.2182169] [AUDIT] [TOKEN_GENERATED] User: user - IP: 0:0:0:0:0:0:0:1 - Message: JWT generated successfully for user
+2026-05-23T16:59:09.243+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:59:09.2423531] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 258 ms
+2026-05-23T16:59:14.056+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:59:14.057+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:14.057+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:59:14.234+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to authenticate since password does not match stored value
+2026-05-23T16:59:14.277+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-7] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_FAILURE_CREDENTIALS for user: user
+2026-05-23T16:59:14.278+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-7] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:14.236269] [AUDIT] [LOGIN_FAILURE_CREDENTIALS] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Invalid password attempt. Failed attempts count: 1
+2026-05-23T16:59:14.303+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-7] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:59:14.3031527] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 401, Duration: 246 ms
+2026-05-23T16:59:15.407+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:59:15.409+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:15.409+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:59:15.587+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to authenticate since password does not match stored value
+2026-05-23T16:59:15.594+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-9] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_FAILURE_CREDENTIALS for user: user
+2026-05-23T16:59:15.595+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-9] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:15.5884643] [AUDIT] [LOGIN_FAILURE_CREDENTIALS] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Invalid password attempt. Failed attempts count: 2
+2026-05-23T16:59:15.609+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-9] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:59:15.6081856] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 401, Duration: 197 ms
+2026-05-23T16:59:17.821+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:59:17.823+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:17.824+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:59:17.998+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-8] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to authenticate since password does not match stored value
+2026-05-23T16:59:18.006+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-8] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_FAILURE_CREDENTIALS for user: user
+2026-05-23T16:59:18.007+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-8] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:17.9999505] [AUDIT] [LOGIN_FAILURE_CREDENTIALS] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Invalid password attempt. Failed attempts count: 3
+2026-05-23T16:59:18.012+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-8] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:59:18.0125037] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 401, Duration: 189 ms
+2026-05-23T16:59:19.131+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:59:19.133+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:19.136+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:59:19.317+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-4] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to authenticate since password does not match stored value
+2026-05-23T16:59:19.325+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-4] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_FAILURE_CREDENTIALS for user: user
+2026-05-23T16:59:19.326+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-4] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:19.3187261] [AUDIT] [LOGIN_FAILURE_CREDENTIALS] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Invalid password attempt. Failed attempts count: 4
+2026-05-23T16:59:19.331+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-4] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:59:19.3316211] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 401, Duration: 198 ms
+2026-05-23T16:59:20.497+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:59:20.497+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:20.498+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:59:20.667+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-1] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to authenticate since password does not match stored value
+2026-05-23T16:59:20.677+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-1] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_FAILURE_CREDENTIALS for user: user
+2026-05-23T16:59:20.678+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-1] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:20.6687546] [AUDIT] [LOGIN_FAILURE_CREDENTIALS] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Invalid password attempt. Failed attempts count: 5
+2026-05-23T16:59:20.693+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-1] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: ACCOUNT_LOCKED for user: user
+2026-05-23T16:59:20.694+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-1] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:20.6795507] [AUDIT] [ACCOUNT_LOCKED] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Account locked due to 5 consecutive failed login attempts
+2026-05-23T16:59:20.704+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-1] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:59:20.7026458] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 423, Duration: 205 ms
+2026-05-23T16:59:21.795+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:59:21.796+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:21.797+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:59:21.815+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-5] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_FAILURE_LOCKED for user: user
+2026-05-23T16:59:21.816+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-5] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:21.8079912] [AUDIT] [LOGIN_FAILURE_LOCKED] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Attempted login on locked account
+2026-05-23T16:59:21.822+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-5] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:59:21.8224715] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 423, Duration: 26 ms
+2026-05-23T16:59:25.134+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T16:59:25.134+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:25.135+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T16:59:25.159+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-3] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_FAILURE_LOCKED for user: user
+2026-05-23T16:59:25.160+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-3] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T16:59:25.1456083] [AUDIT] [LOGIN_FAILURE_LOCKED] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Attempted login on locked account
+2026-05-23T16:59:25.168+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-3] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:59:25.1689577] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 423, Duration: 34 ms
+2026-05-23T16:59:44.479+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /register
+2026-05-23T16:59:44.481+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:44.482+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /register
+2026-05-23T16:59:44.510+05:30  WARN 12060 --- [security] [https-jsse-nio-8443-exec-2] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotSupportedException: Content-Type 'text/plain;charset=UTF-8' is not supported]
+2026-05-23T16:59:44.512+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-2] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:59:44.5110864] Request - Method: POST, URI: /register, IP: 0:0:0:0:0:0:0:1, Status: 415, Duration: 30 ms
+2026-05-23T16:59:44.542+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-05-23T16:59:44.545+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:44.548+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T16:59:55.096+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /register
+2026-05-23T16:59:55.098+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:55.099+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /register
+2026-05-23T16:59:55.145+05:30  WARN 12060 --- [security] [https-jsse-nio-8443-exec-6] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.example.jwtdemo.dto.ApiResponse<?>> com.example.jwtdemo.controller.AuthController.register(com.example.jwtdemo.dto.RegisterRequest,jakarta.servlet.http.HttpServletRequest): [Field error in object 'registerRequest' on field 'role': rejected value [null]; codes [NotNull.registerRequest.role,NotNull.role,NotNull.com.example.jwtdemo.model.Role,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.role,role]; arguments []; default message [role]]; default message [Role cannot be null]] ]
+2026-05-23T16:59:55.150+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T16:59:55.1498502] Request - Method: POST, URI: /register, IP: 0:0:0:0:0:0:0:1, Status: 400, Duration: 51 ms
+2026-05-23T16:59:55.153+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-05-23T16:59:55.154+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T16:59:55.157+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T17:01:39.570+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /register
+2026-05-23T17:01:39.571+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:01:39.571+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /register
+2026-05-23T17:01:39.577+05:30  WARN 12060 --- [security] [https-jsse-nio-8443-exec-5] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Cannot deserialize value of type `com.example.jwtdemo.model.Role` from String "user": not one of the values accepted for Enum class: [SUPER_ADMIN, MODERATOR, USER]]
+2026-05-23T17:01:39.579+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-5] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:01:39.5793475] Request - Method: POST, URI: /register, IP: 0:0:0:0:0:0:0:1, Status: 400, Duration: 9 ms
+2026-05-23T17:01:39.584+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-05-23T17:01:39.584+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:01:39.585+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T17:02:26.680+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /register
+2026-05-23T17:02:26.681+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:02:26.682+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /register
+2026-05-23T17:02:26.694+05:30  WARN 12060 --- [security] [https-jsse-nio-8443-exec-3] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Cannot deserialize value of type `com.example.jwtdemo.model.Role` from String "user": not one of the values accepted for Enum class: [SUPER_ADMIN, MODERATOR, USER]]
+2026-05-23T17:02:26.697+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-3] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:02:26.6969707] Request - Method: POST, URI: /register, IP: 0:0:0:0:0:0:0:1, Status: 400, Duration: 15 ms
+2026-05-23T17:02:26.700+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /error
+2026-05-23T17:02:26.700+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:02:26.702+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T17:03:14.631+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /register
+2026-05-23T17:03:14.632+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:03:14.632+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /register
+2026-05-23T17:03:14.751+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-2] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: REGISTRATION_FAILED for user: user
+2026-05-23T17:03:14.754+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-2] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:03:14.7164996] [AUDIT] [REGISTRATION_FAILED] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Failed registration: username already exists
+2026-05-23T17:03:14.780+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-2] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:03:14.7808948] Request - Method: POST, URI: /register, IP: 0:0:0:0:0:0:0:1, Status: 400, Duration: 149 ms
+2026-05-23T17:03:24.188+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /register
+2026-05-23T17:03:24.189+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:03:24.190+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /register
+2026-05-23T17:03:24.406+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-4] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: REGISTRATION_SUCCESS for user: lakshman
+2026-05-23T17:03:24.407+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-4] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:03:24.4031494] [AUDIT] [REGISTRATION_SUCCESS] User: lakshman - IP: 0:0:0:0:0:0:0:1 - Message: Successfully registered user with role: USER
+2026-05-23T17:03:24.412+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-4] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:03:24.412467] Request - Method: POST, URI: /register, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 223 ms
+2026-05-23T17:04:15.386+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T17:04:15.387+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:04:15.388+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T17:04:15.405+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-1] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_FAILURE_LOCKED for user: user
+2026-05-23T17:04:15.406+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-1] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:04:15.3989354] [AUDIT] [LOGIN_FAILURE_LOCKED] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Attempted login on locked account
+2026-05-23T17:04:15.411+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-1] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:04:15.4114547] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 423, Duration: 24 ms
+2026-05-23T17:04:30.756+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T17:04:30.757+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:04:30.758+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T17:04:30.924+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-5] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2026-05-23T17:04:30.952+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-5] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_SUCCESS for user: lakshman
+2026-05-23T17:04:30.954+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-5] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:04:30.9455642] [AUDIT] [LOGIN_SUCCESS] User: lakshman - IP: 0:0:0:0:0:0:0:1 - Message: User successfully logged in
+2026-05-23T17:04:30.960+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-5] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: TOKEN_GENERATED for user: lakshman
+2026-05-23T17:04:30.962+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-5] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:04:30.9541751] [AUDIT] [TOKEN_GENERATED] User: lakshman - IP: 0:0:0:0:0:0:0:1 - Message: JWT generated successfully for user
+2026-05-23T17:04:30.966+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-5] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:04:30.9665149] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 209 ms
+2026-05-23T17:04:52.652+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /profile
+2026-05-23T17:04:52.937+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /profile
+2026-05-23T17:04:52.951+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-3] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:04:52.951142] Request - Method: GET, URI: /profile, IP: 0:0:0:0:0:0:0:1, Status: 404, Duration: 298 ms
+2026-05-23T17:04:52.954+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-05-23T17:04:52.957+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:04:52.959+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T17:05:03.217+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /profile
+2026-05-23T17:05:03.234+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /profile
+2026-05-23T17:05:03.253+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-2] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:05:03.25337] Request - Method: GET, URI: /profile, IP: 0:0:0:0:0:0:0:1, Status: 404, Duration: 35 ms
+2026-05-23T17:05:03.255+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-05-23T17:05:03.257+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:05:03.258+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T17:05:16.085+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /api/profile
+2026-05-23T17:05:16.134+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /api/profile
+2026-05-23T17:05:16.179+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getProfile(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:05:16.342+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getProfile(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:05:16.347+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:05:16.3475687] Request - Method: GET, URI: /api/profile, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 261 ms
+2026-05-23T17:05:22.129+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /api/profile
+2026-05-23T17:05:22.145+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /api/profile
+2026-05-23T17:05:22.147+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getProfile(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:05:22.150+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getProfile(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:05:22.157+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:05:22.1569636] Request - Method: GET, URI: /api/profile, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 27 ms
+2026-05-23T17:05:22.766+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /api/profile
+2026-05-23T17:05:22.784+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /api/profile
+2026-05-23T17:05:22.786+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getProfile(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:05:22.786+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getProfile(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:05:22.795+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-9] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:05:22.7953866] Request - Method: GET, URI: /api/profile, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 29 ms
+2026-05-23T17:05:23.288+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /api/profile
+2026-05-23T17:05:23.309+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] o.s.security.web.FilterChainProxy        : Secured GET /api/profile
+2026-05-23T17:05:23.312+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getProfile(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:05:23.315+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getProfile(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:05:23.320+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-7] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:05:23.3205785] Request - Method: GET, URI: /api/profile, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 31 ms
+2026-05-23T17:06:48.319+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T17:06:48.335+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T17:06:48.348+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_FAILURE for user: super
+2026-05-23T17:06:48.349+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:06:48.3433663] [AUDIT] [LOGIN_FAILURE] User: super - IP: 0:0:0:0:0:0:0:1 - Message: User not found for login attempt
+2026-05-23T17:06:48.355+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:06:48.3556925] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 401, Duration: 36 ms
+2026-05-23T17:07:09.142+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T17:07:09.167+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T17:07:09.429+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2026-05-23T17:07:09.444+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_SUCCESS for user: admin
+2026-05-23T17:07:09.445+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:07:09.4342136] [AUDIT] [LOGIN_SUCCESS] User: admin - IP: 0:0:0:0:0:0:0:1 - Message: User successfully logged in
+2026-05-23T17:07:09.457+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: TOKEN_GENERATED for user: admin
+2026-05-23T17:07:09.459+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:07:09.4475928] [AUDIT] [TOKEN_GENERATED] User: admin - IP: 0:0:0:0:0:0:0:1 - Message: JWT generated successfully for user
+2026-05-23T17:07:09.472+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:07:09.4729837] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 328 ms
+2026-05-23T17:07:29.370+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Securing POST /api/admin/unlock/user
+2026-05-23T17:07:29.397+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Secured POST /api/admin/unlock/user
+2026-05-23T17:07:29.490+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.unlockUser(java.lang.String,jakarta.servlet.http.HttpServletRequest); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:07:29.492+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.unlockUser(java.lang.String,jakarta.servlet.http.HttpServletRequest); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:07:29.519+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-9] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: ACCOUNT_UNLOCKED for user: user
+2026-05-23T17:07:29.520+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-9] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:07:29.5143003] [AUDIT] [ACCOUNT_UNLOCKED] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Account unlocked by Super Admin
+2026-05-23T17:07:29.525+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-9] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:07:29.5248384] Request - Method: POST, URI: /api/admin/unlock/user, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 154 ms
+2026-05-23T17:07:32.812+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /api/admin/unlock/user
+2026-05-23T17:07:32.834+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] o.s.security.web.FilterChainProxy        : Secured POST /api/admin/unlock/user
+2026-05-23T17:07:32.841+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.unlockUser(java.lang.String,jakarta.servlet.http.HttpServletRequest); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:07:32.842+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-7] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.unlockUser(java.lang.String,jakarta.servlet.http.HttpServletRequest); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:07:32.860+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-7] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: ACCOUNT_UNLOCKED for user: user
+2026-05-23T17:07:32.861+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-7] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:07:32.8541699] [AUDIT] [ACCOUNT_UNLOCKED] User: user - IP: 0:0:0:0:0:0:0:1 - Message: Account unlocked by Super Admin
+2026-05-23T17:07:32.868+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-7] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:07:32.8683362] Request - Method: POST, URI: /api/admin/unlock/user, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 55 ms
+2026-05-23T17:07:48.763+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /login
+2026-05-23T17:07:48.784+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /login
+2026-05-23T17:07:48.987+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-8] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2026-05-23T17:07:48.996+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-8] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: LOGIN_SUCCESS for user: user
+2026-05-23T17:07:48.996+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-8] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:07:48.9904489] [AUDIT] [LOGIN_SUCCESS] User: user - IP: 0:0:0:0:0:0:0:1 - Message: User successfully logged in
+2026-05-23T17:07:49.000+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-8] c.e.jwtdemo.service.AuditLoggerService   : Successfully saved audit log to DB: TOKEN_GENERATED for user: user
+2026-05-23T17:07:49.001+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-8] c.e.jwtdemo.service.AuditLoggerService   : [2026-05-23T17:07:48.9970099] [AUDIT] [TOKEN_GENERATED] User: user - IP: 0:0:0:0:0:0:0:1 - Message: JWT generated successfully for user
+2026-05-23T17:07:49.007+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-8] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:07:49.0079217] Request - Method: POST, URI: /login, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 243 ms
+2026-05-23T17:09:21.876+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/users
+2026-05-23T17:09:21.941+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /api/admin/users
+2026-05-23T17:09:21.948+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAllUsers(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:09:22.000+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] horizationManagerBeforeMethodInterceptor : Failed to authorize ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAllUsers(); target is of class [com.example.jwtdemo.controller.TestController] with authorization manager org.springframework.security.authorization.method.PreAuthorizeAuthorizationManager@878501d and result ExpressionAuthorizationDecision [granted=false, expressionAttribute=hasRole('SUPER_ADMIN')]
+2026-05-23T17:09:22.016+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.s.w.access.AccessDeniedHandlerImpl   : Responding with 403 status code
+2026-05-23T17:09:22.019+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:09:22.0175821] Request - Method: GET, URI: /api/admin/users, IP: 0:0:0:0:0:0:0:1, Status: 403, Duration: 138 ms
+2026-05-23T17:09:22.022+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-05-23T17:09:22.024+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:09:22.024+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T17:09:29.784+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/users
+2026-05-23T17:09:29.805+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /api/admin/users
+2026-05-23T17:09:29.807+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAllUsers(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:09:29.808+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAllUsers(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:09:29.959+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-9] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:09:29.9599969] Request - Method: GET, URI: /api/admin/users, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 174 ms
+2026-05-23T17:10:40.871+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/audit-logs
+2026-05-23T17:10:40.912+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /api/admin/audit-logs
+2026-05-23T17:10:40.917+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:10:40.927+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:10:41.034+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-2] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:10:41.0342149] Request - Method: GET, URI: /api/admin/audit-logs, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 162 ms
+2026-05-23T17:10:47.409+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/audit-logs
+2026-05-23T17:10:47.442+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /api/admin/audit-logs
+2026-05-23T17:10:47.447+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:10:47.450+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] horizationManagerBeforeMethodInterceptor : Failed to authorize ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController] with authorization manager org.springframework.security.authorization.method.PreAuthorizeAuthorizationManager@878501d and result ExpressionAuthorizationDecision [granted=false, expressionAttribute=hasRole('SUPER_ADMIN')]
+2026-05-23T17:10:47.460+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.w.access.AccessDeniedHandlerImpl   : Responding with 403 status code
+2026-05-23T17:10:47.462+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:10:47.4623463] Request - Method: GET, URI: /api/admin/audit-logs, IP: 0:0:0:0:0:0:0:1, Status: 403, Duration: 52 ms
+2026-05-23T17:10:47.465+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-05-23T17:10:47.466+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-23T17:10:47.466+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-23T17:10:52.876+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/audit-logs
+2026-05-23T17:10:52.897+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /api/admin/audit-logs
+2026-05-23T17:10:52.900+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:10:52.902+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:10:52.930+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:10:52.9295987] Request - Method: GET, URI: /api/admin/audit-logs, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 53 ms
+2026-05-23T17:12:30.970+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/audit-logs
+2026-05-23T17:12:31.057+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /api/admin/audit-logs
+2026-05-23T17:12:31.065+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:12:31.070+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-3] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:12:31.125+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-3] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:12:31.1211762] Request - Method: GET, URI: /api/admin/audit-logs, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 147 ms
+2026-05-23T17:12:34.927+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/audit-logs
+2026-05-23T17:12:34.953+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /api/admin/audit-logs
+2026-05-23T17:12:34.956+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:12:34.958+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-2] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:12:34.997+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-2] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:12:34.9968918] Request - Method: GET, URI: /api/admin/audit-logs, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 68 ms
+2026-05-23T17:12:37.478+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/audit-logs
+2026-05-23T17:12:37.502+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /api/admin/audit-logs
+2026-05-23T17:12:37.505+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:12:37.506+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-6] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:12:37.541+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-6] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:12:37.5401971] Request - Method: GET, URI: /api/admin/audit-logs, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 60 ms
+2026-05-23T17:12:47.865+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/audit-logs
+2026-05-23T17:12:47.888+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /api/admin/audit-logs
+2026-05-23T17:12:47.895+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:12:47.896+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-10] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:12:47.942+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-10] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:12:47.9426942] Request - Method: GET, URI: /api/admin/audit-logs, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 73 ms
+2026-05-23T17:13:12.738+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/audit-logs
+2026-05-23T17:13:12.771+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /api/admin/audit-logs
+2026-05-23T17:13:12.775+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:13:12.780+05:30 DEBUG 12060 --- [security] [https-jsse-nio-8443-exec-9] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:13:12.812+05:30  INFO 12060 --- [security] [https-jsse-nio-8443-exec-9] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:13:12.812379] Request - Method: GET, URI: /api/admin/audit-logs, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 71 ms
+2026-05-23T17:13:18.474+05:30  INFO 12060 --- [security] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-23T17:13:18.557+05:30  INFO 12060 --- [security] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-23T17:13:18.600+05:30  INFO 12060 --- [security] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-23T17:13:18.632+05:30  INFO 12060 --- [security] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-23T17:13:18.655+05:30  INFO 12060 --- [security] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-23T17:13:25.740+05:30  INFO 17104 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : Starting JwtdemoApplication using Java 17.0.12 with PID 17104 (C:\Users\Lakshman Singh\Desktop\assignment\target\classes started by Lakshman Singh in C:\Users\Lakshman Singh\Desktop\assignment)
+2026-05-23T17:13:25.743+05:30  INFO 17104 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-05-23T17:13:26.599+05:30  INFO 17104 --- [security] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-23T17:13:26.688+05:30  INFO 17104 --- [security] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 82 ms. Found 2 JPA repository interfaces.
+2026-05-23T17:13:27.273+05:30  INFO 17104 --- [security] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8443 (https)
+2026-05-23T17:13:27.298+05:30  INFO 17104 --- [security] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-23T17:13:27.299+05:30  INFO 17104 --- [security] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2026-05-23T17:13:27.386+05:30  INFO 17104 --- [security] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-23T17:13:27.387+05:30  INFO 17104 --- [security] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1569 ms
+2026-05-23T17:13:27.631+05:30  INFO 17104 --- [security] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-23T17:13:27.704+05:30  INFO 17104 --- [security] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2026-05-23T17:13:27.747+05:30  INFO 17104 --- [security] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-23T17:13:28.010+05:30  INFO 17104 --- [security] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-23T17:13:28.044+05:30  INFO 17104 --- [security] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-23T17:13:28.234+05:30  INFO 17104 --- [security] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@370a8b6e
+2026-05-23T17:13:28.234+05:30  INFO 17104 --- [security] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-23T17:13:28.297+05:30  WARN 17104 --- [security] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-23T17:13:28.316+05:30  INFO 17104 --- [security] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-23T17:13:29.178+05:30  INFO 17104 --- [security] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-23T17:13:29.262+05:30  INFO 17104 --- [security] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-23T17:13:29.605+05:30  INFO 17104 --- [security] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-23T17:13:29.606+05:30  WARN 17104 --- [security] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-23T17:13:29.656+05:30  WARN 17104 --- [security] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-23T17:13:29.986+05:30 DEBUG 17104 --- [security] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, LoggingFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-05-23T17:13:30.368+05:30  INFO 17104 --- [security] [main] o.a.t.util.net.NioEndpoint.certificate   : Connector [https-jsse-nio-8443], TLS virtual host [_default_], certificate type [UNDEFINED] configured from keystore [C:\Users\Lakshman Singh\.keystore] using alias [mykey] with trust store [null]
+2026-05-23T17:13:30.386+05:30  INFO 17104 --- [security] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8443 (https) with context path '/'
+2026-05-23T17:13:30.399+05:30  INFO 17104 --- [security] [main] com.example.jwtdemo.JwtdemoApplication   : Started JwtdemoApplication in 5.227 seconds (process running for 5.51)
+2026-05-23T17:14:02.004+05:30  INFO 17104 --- [security] [https-jsse-nio-8443-exec-5] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-23T17:14:02.005+05:30  INFO 17104 --- [security] [https-jsse-nio-8443-exec-5] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-23T17:14:02.007+05:30  INFO 17104 --- [security] [https-jsse-nio-8443-exec-5] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-23T17:14:02.052+05:30 DEBUG 17104 --- [security] [https-jsse-nio-8443-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/audit-logs
+2026-05-23T17:14:02.357+05:30 DEBUG 17104 --- [security] [https-jsse-nio-8443-exec-5] o.s.security.web.FilterChainProxy        : Secured GET /api/admin/audit-logs
+2026-05-23T17:14:02.393+05:30 DEBUG 17104 --- [security] [https-jsse-nio-8443-exec-5] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:14:02.464+05:30 DEBUG 17104 --- [security] [https-jsse-nio-8443-exec-5] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.example.jwtdemo.controller.TestController.getAuditLogs(); target is of class [com.example.jwtdemo.controller.TestController]
+2026-05-23T17:14:02.632+05:30  INFO 17104 --- [security] [https-jsse-nio-8443-exec-5] c.example.jwtdemo.config.LoggingFilter   : [2026-05-23T17:14:02.6322425] Request - Method: GET, URI: /api/admin/audit-logs, IP: 0:0:0:0:0:0:0:1, Status: 200, Duration: 567 ms
